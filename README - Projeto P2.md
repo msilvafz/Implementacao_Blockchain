@@ -238,8 +238,6 @@ As funções de escrita solicitam confirmação no MetaMask. A mensagem de suces
 
 | Problema | Solução / aprendizado |
 |---|---|
-| `node` e `npm` não reconhecidos | Instalar Node.js e reabrir o terminal. |
-| PowerShell bloqueou `npm.ps1` | Digitar `cmd` e executar os comandos no CMD, sem alterar a política de segurança. |
 | MetaMask criou uma conta diferente | Usar Add wallet → Import an account, não Add account. |
 | MetaMask não conectava à rede | Hardhat havia sido interrompido; reiniciar o nó e refazer o deploy. |
 | Site continuava como administrador após trocar conta | Autorizar a nova conta para o site no MetaMask e atualizar a página. |
