@@ -51,15 +51,6 @@ struct Diploma {
 mapping(bytes32 => Diploma) public diplomas;
 ```
 
-- `struct`: agrupa informações de um diploma.
-- `mapping`: associa uma chave (hash) aos dados do registro. Outro mapping associa endereços às autorizações das instituições.
-- `address`: representa um endereço Ethereum; `bool`: verdadeiro ou falso; `uint256`: inteiro sem sinal; `bytes32`: valor de 32 bytes.
-- `constructor`: executado no deploy; define o administrador como `msg.sender` (conta responsável pela operação).
-- `modifier` e `require`: aplicam restrições. Se uma condição falhar, a operação é revertida (`revert`).
-- `block.timestamp`: data e hora do bloco, usada como data do registro, não necessariamente da emissão acadêmica.
-- `event` e `emit`: definem e registram eventos para rastrear operações.
-- `view`: indica uma função que não modifica o estado do contrato.
-
 ### Funções e permissões
 
 | Função | Finalidade | Quem pode executar |
