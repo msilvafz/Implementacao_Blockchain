@@ -1,7 +1,5 @@
 # ⛓️ Estudos de Blockchain — DiplomaChain
 
-Material de revisão prática da disciplina **Elaborar Plano de Implementação de um Blockchain**. O projeto DiplomaChain foi desenvolvido em duas fases: criação e testes de um contrato inteligente e integração com uma interface web.
-
 ## 🧭 Navegação rápida
 
 [O problema e a solução](#secao-1) · [Conceitos fundamentais](#secao-2) · [Fase 1 — Contrato inteligente](#secao-3) · [Fase 2 — Interface web](#secao-4) · [Configuração e execução](#secao-5) · [Integração JavaScript](#secao-6) · [Testes realizados](#secao-7) · [Problemas e soluções](#secao-8) · [Revisão rápida](#secao-9)
