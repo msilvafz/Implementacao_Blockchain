@@ -24,11 +24,13 @@ Sincroniza relógios físicos usando servidores de tempo e estimativas de atraso
 
 **Atraso médio por sentido:**
 
-`d = [(T4 - T1) - (T3 - T2)] / 2 = (6 - 1)/2 = 2,5s`
+`d = [(T4 - T1) - (T3 - T2)] / 2 = 
+(6 - 1)/2 = 2,5s`
 
 **Correção estimada do relógio:**
 
-`θ = [(T2 - T1) + (T3 - T4)] / 2 = (2 - 3)/2 = -0,5s`
+`θ = [(T2 - T1) + (T3 - T4)] / 2 = 
+(2 - 3)/2 = -0,5s`
 
 > [!WARNING]
 > O slide indica correção de -1s; pela fórmula padrão do NTP, assumindo atrasos simétricos, é -0,5s.
@@ -42,6 +44,9 @@ Consulta os relógios, calcula a média e envia ajustes individuais.
 | Coordenador | 03:00 | +5 min |
 | A | 02:50 | +15 min |
 | B | 03:25 | -20 min |
+
+`Média = Soma dos Desvios / Quantidade de Máquinas` 
+Sempre usando o horário do coordenador como referência
 
 Média dos desvios: `(0 - 10 + 25)/3 = 5 min`.
 
