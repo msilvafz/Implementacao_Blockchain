@@ -46,6 +46,7 @@ Consulta os relógios, calcula a média e envia ajustes individuais.
 | B | 03:25 | -20 min |
 
 `Média = Soma dos Desvios / Quantidade de Máquinas` 
+
 Sempre usando o horário do coordenador como referência
 
 Média dos desvios: `(0 - 10 + 25)/3 = 5 min`.
