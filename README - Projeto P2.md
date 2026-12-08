@@ -1,7 +1,5 @@
 # ⛓️ Estudos de Blockchain — DiplomaChain
 
-Material de revisão prática da disciplina **Elaborar Plano de Implementação de um Blockchain**. O projeto DiplomaChain foi desenvolvido em duas fases: criação e testes de um contrato inteligente e integração com uma interface web.
-
 ## 🧭 Navegação rápida
 
 [O problema e a solução](#secao-1) · [Conceitos fundamentais](#secao-2) · [Fase 1 — Contrato inteligente](#secao-3) · [Fase 2 — Interface web](#secao-4) · [Configuração e execução](#secao-5) · [Integração JavaScript](#secao-6) · [Testes realizados](#secao-7) · [Problemas e soluções](#secao-8) · [Revisão rápida](#secao-9)
@@ -52,15 +50,6 @@ struct Diploma {
 }
 mapping(bytes32 => Diploma) public diplomas;
 ```
-
-- `struct`: agrupa informações de um diploma.
-- `mapping`: associa uma chave (hash) aos dados do registro. Outro mapping associa endereços às autorizações das instituições.
-- `address`: representa um endereço Ethereum; `bool`: verdadeiro ou falso; `uint256`: inteiro sem sinal; `bytes32`: valor de 32 bytes.
-- `constructor`: executado no deploy; define o administrador como `msg.sender` (conta responsável pela operação).
-- `modifier` e `require`: aplicam restrições. Se uma condição falhar, a operação é revertida (`revert`).
-- `block.timestamp`: data e hora do bloco, usada como data do registro, não necessariamente da emissão acadêmica.
-- `event` e `emit`: definem e registram eventos para rastrear operações.
-- `view`: indica uma função que não modifica o estado do contrato.
 
 ### Funções e permissões
 
@@ -249,8 +238,6 @@ As funções de escrita solicitam confirmação no MetaMask. A mensagem de suces
 
 | Problema | Solução / aprendizado |
 |---|---|
-| `node` e `npm` não reconhecidos | Instalar Node.js e reabrir o terminal. |
-| PowerShell bloqueou `npm.ps1` | Digitar `cmd` e executar os comandos no CMD, sem alterar a política de segurança. |
 | MetaMask criou uma conta diferente | Usar Add wallet → Import an account, não Add account. |
 | MetaMask não conectava à rede | Hardhat havia sido interrompido; reiniciar o nó e refazer o deploy. |
 | Site continuava como administrador após trocar conta | Autorizar a nova conta para o site no MetaMask e atualizar a página. |
