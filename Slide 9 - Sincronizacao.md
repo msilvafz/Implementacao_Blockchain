@@ -76,7 +76,7 @@ Regra: se a → b, então C(a) < C(b). O inverso não é necessariamente verdade
 
 A cada evento local ou envio, incrementa-se o contador. Ao receber uma mensagem com timestamp T:
 
-`C = max(C_local, T) + 1`
+`C = max(C_local, T_recebido) + 1`
 
 Exemplo da aula: P3 envia com 60; P2 receberia com 56, mas ajusta para 61. Depois P2 envia com 69; P1 ajusta o recebimento para 70.
 
